@@ -86,3 +86,7 @@ FAQs (Frequently Asked Questions)
 
 We will do our best to merge as much as possible from everyone. However, time is limited and the merge conflicts are horrible 😲 <3
 
+
+## Contributors
+
+- @h3n1x0s
